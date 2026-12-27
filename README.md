@@ -60,7 +60,7 @@ When it gets updated, a new file gets added (format: `aagui[number].json`), `aag
 
 # Installation
 
-1. Install `aagui.json` from this repository
+1. Choose a version (view versions info at "Information – Files"), then install that `.json` file from this repository.
 2. Place it in the appropriate controls directory for your launcher.
 3. Select or load the configuration.
 4. Launch Minecraft and enjoy!
