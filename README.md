@@ -6,19 +6,33 @@
 
 These following are the controls/buttons you will encounter while using:
 
+
 The arrow keys: WASD (depends on which direction an arrow points to)
+
 Diamond shape: Crouch; `SHIFT_LEFT`
+
 JUMP: self-explanatory; `SPACE`
+
 PRI: Break blocks (idk more usage of it); `SPECIAL_PRI`
+
 SEC: Place blocks (idk more usage of it); `SPECIAL_SEC`
+
 MOUSE: Adds the mouse; `SPECIAL_Mouse`
+
 CHAT: Opens chat; `T`
+
 KEYBOARD: Opens your device's keyboard; `SPECIAL_Keyboard`
+
 Tab: idk usage of it; `TAB`
+
 3RD: 3rd person (or switch back to 1st person); `F5`
+
 INV: Opens inventory: `E`
+
 PAUSE: Pauses the game; `BACK`, or for you to understand it better: `ESC`
+
 GUI: shows/hides the GUI; `SPECIAL_GUI`
+
 
 ## DEBUG
 
